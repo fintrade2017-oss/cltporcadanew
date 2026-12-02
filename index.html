@@ -519,8 +519,8 @@ section {
 .infra-spec .v { font-family: 'Fraunces', serif; font-size: 20px; color: var(--gold-light); margin-bottom: 4px; }
 .infra-spec .l { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 
-/* === CASINO === */
-.casino {
+/* === WELLNESS & LONGEVITY SANCTUARY === */
+.wellness {
   background: 
     radial-gradient(ellipse at 50% 50%, rgba(201, 169, 110, 0.1) 0%, transparent 60%),
     var(--bg-volcanic);
@@ -528,7 +528,7 @@ section {
   position: relative;
   overflow: hidden;
 }
-.casino::before {
+.wellness::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -537,30 +537,31 @@ section {
     repeating-linear-gradient(-45deg, transparent 0, transparent 60px, rgba(201, 169, 110, 0.02) 60px, rgba(201, 169, 110, 0.02) 61px);
   pointer-events: none;
 }
-.casino-content { position: relative; z-index: 2; }
-.casino-header { text-align: center; margin-bottom: 80px; }
-.casino-header .section-label { justify-content: center; }
-.casino-header .section-label::after { content: ''; width: 30px; height: 1px; background: var(--gold); }
-.casino-header .section-label::before { display: none; }
-.casino-header h2 { font-family: 'Fraunces', serif; font-weight: 300; font-size: clamp(40px, 6vw, 76px); line-height: 1.05; margin-bottom: 24px; }
-.casino-header h2 .italic { color: var(--gold-light); }
-.casino-header p { font-size: 18px; color: var(--muted); max-width: 680px; margin: 0 auto; line-height: 1.7; }
-.casino-main { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-bottom: 80px; }
-.casino-visual { aspect-ratio: 4 / 5; background: linear-gradient(180deg, #1a1410 0%, #0d0907 100%); border: 1px solid var(--gold); position: relative; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.6), inset 0 0 60px rgba(201, 169, 110, 0.05); }
-.casino-visual img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease; }
-.casino-visual:hover img { transform: scale(1.05); }
-.casino-info h3 { font-family: 'Fraunces', serif; font-weight: 400; font-size: 36px; margin-bottom: 24px; color: var(--gold-light); }
-.casino-info p { color: var(--muted); font-size: 16px; line-height: 1.8; margin-bottom: 32px; }
-.security-block { background: var(--bg-card); border: 1px solid var(--border-strong); padding: 36px; margin-top: 32px; position: relative; }
-.security-block::before { content: 'SEGURIDAD'; position: absolute; top: -10px; left: 32px; background: var(--bg-volcanic); padding: 0 14px; font-size: 11px; letter-spacing: 0.3em; color: var(--gold); }
-.security-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 12px; }
-.security-item { display: flex; gap: 14px; align-items: flex-start; }
-.security-item .n { font-family: 'Fraunces', serif; color: var(--gold); font-size: 16px; line-height: 1.4; flex-shrink: 0; }
-.security-item .t { font-size: 13px; color: var(--cream); line-height: 1.5; }
-.casino-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding: 60px 0; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); }
-.casino-stat { text-align: center; }
-.casino-stat .v { font-family: 'Fraunces', serif; font-size: 48px; color: var(--gold-light); line-height: 1; margin-bottom: 8px; font-weight: 300; }
-.casino-stat .l { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+.wellness-content { position: relative; z-index: 2; }
+.wellness-header { text-align: center; margin-bottom: 80px; }
+.wellness-header .section-label { justify-content: center; }
+.wellness-header .section-label::after { content: ''; width: 30px; height: 1px; background: var(--gold); }
+.wellness-header .section-label::before { display: none; }
+.wellness-header h2 { font-family: 'Fraunces', serif; font-weight: 300; font-size: clamp(40px, 6vw, 76px); line-height: 1.05; margin-bottom: 24px; }
+.wellness-header h2 .italic { color: var(--gold-light); }
+.wellness-header p { font-size: 18px; color: var(--muted); max-width: 680px; margin: 0 auto; line-height: 1.7; }
+.wellness-main { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-bottom: 80px; align-items: start; }
+.wellness-visual { aspect-ratio: 4 / 5; background: linear-gradient(180deg, #1a1410 0%, #0d0907 100%); border: 1px solid var(--gold); position: relative; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.6), inset 0 0 60px rgba(201, 169, 110, 0.05); }
+.wellness-visual img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease; }
+.wellness-visual:hover img { transform: scale(1.05); }
+.wellness-info h3 { font-family: 'Fraunces', serif; font-weight: 400; font-size: 36px; margin-bottom: 24px; color: var(--gold-light); }
+.wellness-info p { color: var(--muted); font-size: 16px; line-height: 1.8; margin-bottom: 28px; }
+.treatments-block { background: var(--bg-card); border: 1px solid var(--border-strong); padding: 36px; margin-top: 24px; position: relative; }
+.treatments-block::before { content: 'PROGRAMAS'; position: absolute; top: -10px; left: 32px; background: var(--bg-volcanic); padding: 0 14px; font-size: 11px; letter-spacing: 0.3em; color: var(--gold); }
+.treatment-track { margin-bottom: 24px; }
+.treatment-track:last-child { margin-bottom: 0; }
+.treatment-track h4 { font-family: 'Fraunces', serif; font-size: 20px; color: var(--gold-light); margin-bottom: 10px; }
+.treatment-lines p { font-size: 14px; color: var(--cream); line-height: 1.55; margin-bottom: 4px; opacity: 0.92; }
+.treatment-lines p:last-child { margin-bottom: 0; }
+.wellness-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding: 60px 0; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); }
+.wellness-stat { text-align: center; }
+.wellness-stat .v { font-family: 'Fraunces', serif; font-size: 48px; color: var(--gold-light); line-height: 1; margin-bottom: 8px; font-weight: 300; }
+.wellness-stat .l { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
 
 /* === SOSTENIBILIDAD === */
 .sostenibilidad { background: var(--bg-volcanic); border-top: 1px solid var(--border); }
@@ -664,9 +665,8 @@ footer { background: var(--bg-volcanic); padding: 100px 48px 40px; border-top: 1
   .plaza-mayor { grid-template-columns: 1fr; }
   .terapia-grid { grid-template-columns: 1fr; }
   .infra-grid { grid-template-columns: 1fr; }
-  .casino-main { grid-template-columns: 1fr; }
-  .casino-stats { grid-template-columns: 1fr 1fr; }
-  .security-grid { grid-template-columns: 1fr; }
+  .wellness-main { grid-template-columns: 1fr; }
+  .wellness-stats { grid-template-columns: 1fr 1fr; }
   .sost-grid { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -674,7 +674,7 @@ footer { background: var(--bg-volcanic); padding: 100px 48px 40px; border-top: 1
   .hero h1 { font-size: 40px; }
   .hero-stats { grid-template-columns: 1fr; gap: 20px; }
   .hotel-zones { grid-template-columns: 1fr; }
-  .casino-stats { grid-template-columns: 1fr; }
+  .wellness-stats { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
   .parcela-legend { grid-template-columns: 1fr; }
   .epoxy-block { padding: 30px; }
@@ -701,7 +701,7 @@ footer { background: var(--bg-volcanic); padding: 100px 48px 40px; border-top: 1
       <a href="#hotel" data-es="Hotel" data-en="Hotel">Hotel</a>
       <a href="#villas-tierra" data-es="Villas Tierra" data-en="Land Villas">Villas Tierra</a>
       <a href="#villas-mar" data-es="Villas Mar" data-en="Sea Villas">Villas Mar</a>
-      <a href="#casino" data-es="Casino" data-en="Casino">Casino</a>
+      <a href="#wellness" data-es="Wellness & Longevity" data-en="Wellness & Longevity">Wellness & Longevity</a>
     </div>
     <button class="lang-btn" id="lang-toggle">EN</button>
     <a href="#contacto" class="nav-cta" data-es="Solicitar Dossier" data-en="Request Dossier">Solicitar Dossier</a>
@@ -725,8 +725,8 @@ footer { background: var(--bg-volcanic); padding: 100px 48px 40px; border-top: 1
       <h1 data-es="Donde el <span class='italic'>volcán</span><br>encuentra el <span class='strong'>mar.</span>" data-en="Where the <span class='italic'>volcano</span><br>meets the <span class='strong'>sea.</span>">
         Donde el <span class="italic">volcán</span><br>encuentra el <span class="strong">mar.</span>
       </h1>
-      <p class="hero-desc" data-es="Un complejo ecoresort de 100 villas — 50 sobre tierra de 500 m², 50 sobre el mar diáfanas con piscina infinita — más un hotel de 8 000 m², casino de glamour absoluto, centro de terapia, marina de lujo y pista de aterrizaje. Construido en CLT, acero galvanizado y suelos de epoxy." data-en="An ecoresort complex of 100 villas — 50 on land of 500 m², 50 over the sea open-plan with infinity pools — plus an 8,000 m² hotel, a casino of absolute glamour, a therapy center, a luxury marina, and a landing strip. Built with CLT, galvanized steel, and epoxy floors.">
-        Un complejo ecoresort de 100 villas — 50 sobre tierra de 500 m², 50 sobre el mar diáfanas con piscina infinita — más un hotel de 8 000 m², casino de glamour absoluto, centro de terapia, marina de lujo y pista de aterrizaje. Construido en CLT, acero galvanizado y suelos de epoxy.
+      <p class="hero-desc" data-es="Un complejo ecoresort de 100 villas — 50 sobre tierra de 500 m², 50 sobre el mar diáfanas con piscina infinita — más un hotel de 8 000 m², Wellness & Longevity Sanctuary, centro de terapia, marina de lujo y pista de aterrizaje. Construido en CLT, acero galvanizado y suelos de epoxy." data-en="An ecoresort complex of 100 villas — 50 on land of 500 m², 50 over the sea open-plan with infinity pools — plus an 8,000 m² hotel, a Wellness & Longevity Sanctuary, a therapy center, a luxury marina, and a landing strip. Built with CLT, galvanized steel, and epoxy floors.">
+        Un complejo ecoresort de 100 villas — 50 sobre tierra de 500 m², 50 sobre el mar diáfanas con piscina infinita — más un hotel de 8 000 m², Wellness & Longevity Sanctuary, centro de terapia, marina de lujo y pista de aterrizaje. Construido en CLT, acero galvanizado y suelos de epoxy.
       </p>
       <div class="hero-stats">
         <div class="hero-stat"><div class="num">100</div><div class="label" data-es="Villas Totales" data-en="Total Villas">Villas Totales</div></div>
@@ -978,48 +978,60 @@ footer { background: var(--bg-volcanic); padding: 100px 48px 40px; border-top: 1
   </div>
 </section>
 
-<!-- CASINO -->
-<section class="casino" id="casino">
-  <div class="casino-content">
+<!-- WELLNESS & LONGEVITY SANCTUARY -->
+<section class="wellness" id="wellness">
+  <div class="wellness-content">
     <div class="container">
-      <div class="casino-header">
-        <div class="section-label" data-es="VII · Casino" data-en="VII · Casino">VII · Casino</div>
-        <h2 data-es="Una sala de <span class='italic'>glamour europeo</span><br>en el corazón del Pacífico." data-en="A room of <span class='italic'>European glamour</span><br>in the heart of the Pacific.">
-          Una sala de <span class="italic">glamour europeo</span><br>en el corazón del Pacífico.
+      <div class="wellness-header">
+        <div class="section-label" data-es="VII · Wellness & Longevity Sanctuary" data-en="VII · Wellness & Longevity Sanctuary">VII · Wellness & Longevity Sanctuary</div>
+        <h2 data-es="Un santuario de <span class='italic'>bienestar y longevidad</span><br>en el corazón del Pacífico." data-en="A sanctuary of <span class='italic'>wellness and longevity</span><br>in the heart of the Pacific.">
+          Un santuario de <span class="italic">bienestar y longevidad</span><br>en el corazón del Pacífico.
         </h2>
-        <p data-es="El casino es un edificio independiente, conectado al hotel por una galería acristalada. Blindado en su perímetro, vigilado en cada rincón, recubierto en maderas nobles y latón envejecido. Un salón donde el juego se vuelve ceremonia." data-en="The casino is an independent building, connected to the hotel by a glass gallery. Armored on its perimeter, guarded in every corner, covered in fine woods and aged brass. A room where gambling becomes ceremony.">
-          El casino es un edificio independiente, conectado al hotel por una galería acristalada. Blindado en su perímetro, vigilado en cada rincón, recubierto en maderas nobles y latón envejecido. Un salón donde el juego se vuelve ceremonia.
+        <p data-es="El Wellness & Longevity Sanctuary ocupa un pabellón independiente conectado al hotel por una galería acristalada, rodeado de naturaleza tropical, maderas nobles y arquitectura serena. Un espacio diseñado para restaurar el equilibrio físico, metabólico y mental." data-en="The Wellness & Longevity Sanctuary occupies an independent pavilion connected to the hotel by a glass gallery, surrounded by tropical nature, fine woods, and serene architecture. A space designed to restore physical, metabolic, and mental balance.">
+          El Wellness & Longevity Sanctuary ocupa un pabellón independiente conectado al hotel por una galería acristalada, rodeado de naturaleza tropical, maderas nobles y arquitectura serena. Un espacio diseñado para restaurar el equilibrio físico, metabólico y mental.
         </p>
       </div>
 
-      <div class="casino-main">
-        <!-- Aquí se integra la nueva imagen del casino -->
-        <div class="casino-visual reveal">
-          <img src="images/MONTEPACI.PNG" alt="Casino Porcada">
+      <div class="wellness-main">
+        <div class="wellness-visual reveal">
+          <img src="images/wellness.png" alt="Logo Wellness & Longevity Sanctuary">
         </div>
 
-        <div class="casino-info reveal">
-          <h3 data-es="Donde el juego se vuelve <em style='color:var(--coral);font-style:italic;'>ceremonia.</em>" data-en="Where gambling becomes <em style='color:var(--coral);font-style:italic;'>ceremony.</em>">Donde el juego se vuelve <em style="color:var(--coral);font-style:italic;">ceremonia.</em></h3>
-          <p data-es="El casino ocupa un pabellón independiente de 1 800 m², conectado al hotel por una galería acristalada de 30 metros. La planta libre se organiza en tres salas: salón principal, salón alto y salón privado. Muros de CLT, columnas de acero galvanizado revestidas en latón, cielorrasos art déco con lucernarios, y suelos de epoxy pulido efecto mármol negro." data-en="The casino occupies an independent pavilion of 1,800 m², connected to the hotel by a 30-meter glass gallery. The open floor plan is organized into three rooms: main salon, high salon, and private salon. CLT walls, galvanized steel columns clad in brass, Art Deco ceilings with skylights, and polished epoxy floors with a black marble effect.">
-            El casino ocupa un pabellón independiente de 1 800 m², conectado al hotel por una galería acristalada de 30 metros. La planta libre se organiza en tres salas: salón principal, salón alto y salón privado. Muros de CLT, columnas de acero galvanizado revestidas en latón, cielorrasos art déco con lucernarios, y suelos de epoxy pulido efecto mármol negro.
+        <div class="wellness-info reveal">
+          <h3 data-es="Donde la longevidad se vuelve <em style='color:var(--coral);font-style:italic;'>ritual.</em>" data-en="Where longevity becomes <em style='color:var(--coral);font-style:italic;'>ritual.</em>">Donde la longevidad se vuelve <em style="color:var(--coral);font-style:italic;">ritual.</em></h3>
+          <p data-es="El santuario integra diagnóstico preventivo, recuperación celular, hidroterapia marina y nutrición funcional en un entorno privado de máxima calma. Sus protocolos se estructuran en dos modalidades adaptadas al ritmo de cada huésped." data-en="The sanctuary integrates preventive diagnostics, cellular recovery, marine hydrotherapy, and functional nutrition in a private environment of maximum calm. Its protocols are structured into two modalities tailored to each guest's pace.">
+            El santuario integra diagnóstico preventivo, recuperación celular, hidroterapia marina y nutrición funcional en un entorno privado de máxima calma. Sus protocolos se estructuran en dos modalidades adaptadas al ritmo de cada huésped.
           </p>
 
-          <div class="security-block">
-            <div class="security-grid">
-              <div class="security-item"><div class="n">01</div><div class="t" data-es="Perímetro blindado con muros de hormigón armado 300 mm en sótano." data-en="Armored perimeter with 300 mm reinforced concrete walls in the basement.">Perímetro blindado con muros de hormigón armado 300 mm en sótano.</div></div>
-              <div class="security-item"><div class="n">02</div><div class="t" data-es="Circuito cerrado de 96 cámaras 4K con analítica IA y reconocimiento facial." data-en="96 4K cameras closed circuit with AI analytics and facial recognition.">Circuito cerrado de 96 cámaras 4K con analítica IA y reconocimiento facial.</div></div>
-              <div class="security-item"><div class="n">03</div><div class="t" data-es="Cámara acorazada subterránea clase III con doble puerta temporizada." data-en="Underground Class III armored vault with double timed door.">Cámara acorazada subterránea clase III con doble puerta temporizada.</div></div>
-              <div class="security-item"><div class="n">04</div><div class="t" data-es="Control de accesos biométrico (huella + iris) en salas privadas." data-en="Biometric access control (fingerprint + iris) in private rooms.">Control de accesos biométrico (huella + iris) en salas privadas.</div></div>
+          <div class="treatments-block">
+            <div class="treatment-track">
+              <h4 data-es="Tratamientos Cortos · Formato Ejecutivo" data-en="Short Treatments · Executive Format">Tratamientos Cortos · Formato Ejecutivo</h4>
+              <div class="treatment-lines" data-es="<p>Programa intensivo de 3 a 7 días diseñado para directivos y viajeros de alta exigencia.</p><p>Incluye chequeo biométrico integral, regulación del sueño y manejo del estrés agudo.</p><p>Combina terapia hiperbárica, crioterapia, fisioterapia y nutrición de rápida asimilación.</p><p>Enfocado en recuperar claridad mental, energía sostenida y resiliencia en estancias breves.</p>" data-en="<p>Intensive 3-to-7-day program designed for executives and high-demand travelers.</p><p>Includes comprehensive biometric screening, sleep regulation, and acute stress management.</p><p>Combines hyperbaric therapy, cryotherapy, physiotherapy, and fast-assimilation nutrition.</p><p>Focused on restoring mental clarity, sustained energy, and resilience during brief stays.</p>">
+                <p>Programa intensivo de 3 a 7 días diseñado para directivos y viajeros de alta exigencia.</p>
+                <p>Incluye chequeo biométrico integral, regulación del sueño y manejo del estrés agudo.</p>
+                <p>Combina terapia hiperbárica, crioterapia, fisioterapia y nutrición de rápida asimilación.</p>
+                <p>Enfocado en recuperar claridad mental, energía sostenida y resiliencia en estancias breves.</p>
+              </div>
+            </div>
+
+            <div class="treatment-track">
+              <h4 data-es="Tratamientos Largos · Plazos Habituales" data-en="Long Treatments · Standard Timelines">Tratamientos Largos · Plazos Habituales</h4>
+              <div class="treatment-lines" data-es="<p>Estancias de 2 a 4 semanas, o ciclos trimestrales de 12 semanas en los plazos habituales de longevidad.</p><p>Aborda longevidad celular, equilibrio metabólico, recomposición corporal y salud cardiovascular.</p><p>Integra seguimiento médico continuo, protocolos regenerativos, movimiento guiado y crononutrición.</p><p>Culmina con reevaluación clínica completa y plan de mantenimiento personalizado a largo plazo.</p>" data-en="<p>Stays of 2 to 4 weeks, or quarterly 12-week cycles following standard longevity timelines.</p><p>Addresses cellular longevity, metabolic balance, body recomposition, and cardiovascular health.</p><p>Integrates continuous medical monitoring, regenerative protocols, guided movement, and chrononutrition.</p><p>Concludes with a full clinical reassessment and a personalized long-term maintenance plan.</p>">
+                <p>Estancias de 2 a 4 semanas, o ciclos trimestrales de 12 semanas en los plazos habituales de longevidad.</p>
+                <p>Aborda longevidad celular, equilibrio metabólico, recomposición corporal y salud cardiovascular.</p>
+                <p>Integra seguimiento médico continuo, protocolos regenerativos, movimiento guiado y crononutrición.</p>
+                <p>Culmina con reevaluación clínica completa y plan de mantenimiento personalizado a largo plazo.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="casino-stats">
-        <div class="casino-stat"><div class="v">1 800<sup style="font-size:14px;">m²</sup></div><div class="l" data-es="Superficie" data-en="Area">Superficie</div></div>
-        <div class="casino-stat"><div class="v">3</div><div class="l" data-es="Salas de Juego" data-en="Gaming Rooms">Salas de Juego</div></div>
-        <div class="casino-stat"><div class="v">96</div><div class="l" data-es="Cámaras 4K" data-en="4K Cameras">Cámaras 4K</div></div>
-        <div class="casino-stat"><div class="v">24/7</div><div class="l" data-es="Vigilancia" data-en="Surveillance">Vigilancia</div></div>
+      <div class="wellness-stats">
+        <div class="wellness-stat"><div class="v">3–7<sup style="font-size:14px;">días</sup></div><div class="l" data-es="Ciclo Ejecutivo" data-en="Executive Cycle">Ciclo Ejecutivo</div></div>
+        <div class="wellness-stat"><div class="v">2–12<sup style="font-size:14px;">sem</sup></div><div class="l" data-es="Plazos Habituales" data-en="Standard Timelines">Plazos Habituales</div></div>
+        <div class="wellness-stat"><div class="v">360°</div><div class="l" data-es="Biomarcadores" data-en="Biomarkers">Biomarcadores</div></div>
+        <div class="wellness-stat"><div class="v">24/7</div><div class="l" data-es="Atención Privada" data-en="Private Care">Atención Privada</div></div>
       </div>
     </div>
   </div>
@@ -1074,8 +1086,8 @@ footer { background: var(--bg-volcanic); padding: 100px 48px 40px; border-top: 1
     <div class="membresia-content">
       <div class="section-label" data-es="IX · Membresía Exclusiva" data-en="IX · Exclusive Membership">IX · Membresía Exclusiva</div>
       <h2 data-es="Privilegios para <span class='italic'>propietarios</span>." data-en="Privileges for <span class='italic'>owners</span>.">Privilegios para <span class="italic">propietarios</span>.</h2>
-      <p data-es="Los propietarios de las villas acceden a beneficios exclusivos dentro del ecoresort, desde accesos privilegiados al casino y centro de terapia, hasta servicios personalizados de hospitalidad en todo el complejo." data-en="Villa owners access exclusive benefits within the ecoresort, from privileged access to the casino and therapy center, to personalized hospitality services throughout the complex.">
-        Los propietarios de las villas acceden a beneficios exclusivos dentro del ecoresort, desde accesos privilegiados al casino y centro de terapia, hasta servicios personalizados de hospitalidad en todo el complejo.
+      <p data-es="Los propietarios de las villas acceden a beneficios exclusivos dentro del ecoresort, desde accesos privilegiados al Wellness & Longevity Sanctuary y centro de terapia, hasta servicios personalizados de hospitalidad en todo el complejo." data-en="Villa owners access exclusive benefits within the ecoresort, from privileged access to the Wellness & Longevity Sanctuary and therapy center, to personalized hospitality services throughout the complex.">
+        Los propietarios de las villas acceden a beneficios exclusivos dentro del ecoresort, desde accesos privilegiados al Wellness & Longevity Sanctuary y centro de terapia, hasta servicios personalizados de hospitalidad en todo el complejo.
       </p>
       <img src="images/mem1.png" alt="Membresía de propietarios de villas" class="membresia-img reveal">
     </div>
@@ -1087,8 +1099,8 @@ footer { background: var(--bg-volcanic); padding: 100px 48px 40px; border-top: 1
   <div class="footer-grid">
     <div class="footer-brand">
       <img src="images/logo.png" alt="Takyma Investment Pioneer">
-      <p data-es="Manifiesto arquitectónico para la isla Porcada, Pacífico panameño. CLT, acero galvanizado y epoxy al servicio de un ecoresort autónomo de 100 villas, hotel, casino, centro de terapia, marina y pista de aterrizaje." data-en="Architectural manifesto for Porcada Island, Panamanian Pacific. CLT, galvanized steel, and epoxy at the service of an autonomous ecoresort with 100 villas, hotel, casino, therapy center, marina, and landing strip.">
-        Manifiesto arquitectónico para la isla Porcada, Pacífico panameño. CLT, acero galvanizado y epoxy al servicio de un ecoresort autónomo de 100 villas, hotel, casino, centro de terapia, marina y pista de aterrizaje.
+      <p data-es="Manifiesto arquitectónico para la isla Porcada, Pacífico panameño. CLT, acero galvanizado y epoxy al servicio de un ecoresort autónomo de 100 villas, hotel, Wellness & Longevity Sanctuary, centro de terapia, marina y pista de aterrizaje." data-en="Architectural manifesto for Porcada Island, Panamanian Pacific. CLT, galvanized steel, and epoxy at the service of an autonomous ecoresort with 100 villas, hotel, Wellness & Longevity Sanctuary, therapy center, marina, and landing strip.">
+        Manifiesto arquitectónico para la isla Porcada, Pacífico panameño. CLT, acero galvanizado y epoxy al servicio de un ecoresort autónomo de 100 villas, hotel, Wellness & Longevity Sanctuary, centro de terapia, marina y pista de aterrizaje.
       </p>
     </div>
     <div class="footer-col">
@@ -1101,7 +1113,7 @@ footer { background: var(--bg-volcanic); padding: 100px 48px 40px; border-top: 1
     <div class="footer-col">
       <h4 data-es="Programa" data-en="Program">Programa</h4>
       <a href="#villas-mar" data-es="Villas Mar" data-en="Sea Villas">Villas Mar</a>
-      <a href="#casino" data-es="Casino" data-en="Casino">Casino</a>
+      <a href="#wellness" data-es="Wellness & Longevity" data-en="Wellness & Longevity">Wellness & Longevity</a>
       <a href="#sostenibilidad" data-es="Autonomía" data-en="Autonomy">Autonomía</a>
     </div>
     <div class="footer-col">
